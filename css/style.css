@@ -493,8 +493,14 @@ main > .container { padding-top: 40px; }
   .promo-image { display: none; }
   .footer-social { justify-content: center; }
   
-  .menu-nav-sticky { top: 0 !important; }
-  .menu-nav-inner { flex-direction: column; align-items: stretch; gap: 10px; }
+  .menu-nav-sticky { 
+    top: 0 !important; 
+    width: 100%;
+    background-color: var(--bg) !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3) !important;
+    border-bottom: 2px solid var(--primary);
+  }
+  .menu-nav-inner { flex-direction: column; align-items: stretch; gap: 12px; padding: 10px 15px; }
   .menu-search-wrap { width: 100%; }
 }
 
