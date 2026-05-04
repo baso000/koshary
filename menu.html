@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المنيو | كشري التحرير</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير" style="height: 40px; vertical-align: middle;"> كشري التحرير</a>
+    <nav class="desktop-nav">
+      <ul>
+        <li><a id="nav-index" href="index.html">الرئيسية</a></li>
+        <li><a id="nav-menu" href="menu.html" class="active">المنيو</a></li>
+        <li><a id="nav-reservation" href="reservation.html">احجز مكان</a></li>
+        <li><a id="nav-delivery" href="delivery.html">التوصيل</a></li>
+        <li><a id="nav-reviews" href="reviews.html">الآراء</a></li>
+        <li><a id="nav-contact" href="contact.html">اتصل بنا</a></li>
+        <li><a id="nav-team" href="team.html">فريق العمل</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <span id="userWelcome"></span>
+      <button id="themeSwitchBtn" class="btn-theme" title="تبديل الثيم"><i class="fas fa-moon"></i></button>
+      <a href="login.html" class="btn-login"><i class="fas fa-user"></i> تسجيل الدخول</a>
+    </div>
+  </div>
+</header>
+<main>
+<div class="container">
+  <div class="support-hero">
+    <h1><i class="fas fa-list"></i> منيو كشري التحرير الرسمي</h1>
+    <p>اختار من أحلى أطباق الكشري، والتحلية بأسعار التحرير الرسمية</p>
+  </div>
+</div>
+
+<div class="menu-nav-sticky">
+  <div class="container menu-nav-inner">
+    <div class="category-shortcuts">
+      <button class="shortcut-btn active" onclick="scrollToSection('koshary')">أطباق الكشري</button>
+      <button class="shortcut-btn" onclick="scrollToSection('desserts')">تحلية وإضافات</button>
+      <button class="shortcut-btn" onclick="scrollToSection('drinks')">المشروبات</button>
+    </div>
+    <div class="menu-search-wrap">
+      <i class="fas fa-search"></i>
+      <input type="text" id="menuSearch" placeholder="دور على اللي نفسك فيه..." onkeyup="filterMenu()">
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  
+  <!-- Koshary Section -->
+  <section class="food-section" id="koshary">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">أطباق الكشري</h2>
+        <p>الأصل والطعم اللي مبيتغيرش</p>
+      </div>
+    </div>
+    <div class="food-grid">
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/علبة التحرير.jpg" alt="كشري تحرير"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">كشري تحرير</h3>
+          <p class="food-card-desc">صلصة طماطم (1)، دقة (1)، شطة (1)، بصل محمر (1)، ملعقة (1).</p>
+          <div class="food-card-footer"><span class="food-price">40 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/علبة توب.jpg" alt="توب تحرير"><span class="food-card-badge">الأكثر طلباً</span><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">توب تحرير</h3>
+          <p class="food-card-desc">صلصة طماطم (1)، دقة (1)، شطة (1)، بصل محمر (1)، ملعقة (1).</p>
+          <div class="food-card-footer"><span class="food-price">55 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/علبة لارج.jpg" alt="لارج تحرير"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">لارج تحرير</h3>
+          <p class="food-card-desc">صلصة طماطم (1)، دقة (1)، شطة (1)، بصل محمر (1)، ملعقة (1).</p>
+          <div class="food-card-footer"><span class="food-price">65 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/علبة كينج .jpg" alt="كينج تحرير"><span class="food-card-badge badge-gold">وجبة الملوك</span><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">كينج تحرير</h3>
+          <p class="food-card-desc">صلصة طماطم (1)، دقة (2)، شطة (2)، بصل محمر (2)، ملعقة (1).</p>
+          <div class="food-card-footer"><span class="food-price">80 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/ميجا فويل.jpg" alt="وجبة ميجا لـ 3 أفراد"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">وجبة ميجا لـ 3 أفراد</h3>
+          <p class="food-card-desc">صلصة طماطم (4)، دقة (4)، شطة (4)، بصل محمر (3)، ملعقة (4).</p>
+          <div class="food-card-footer"><span class="food-price">185 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/ميجا فويل.jpg" alt="وجبة عائلية لـ 5 أفراد"><span class="food-card-badge badge-green">للعيلة</span><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">وجبة عائلية لـ 5 أفراد</h3>
+          <p class="food-card-desc">صلصة طماطم (6)، دقة (8)، شطة (8)، بصل محمر (6)، ملعقة (6).</p>
+          <div class="food-card-footer"><span class="food-price">300 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Desserts & Addons -->
+  <section class="food-section" id="desserts">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">تحلية وإضافات</h2>
+        <p>حلي بعد الأكلة</p>
+      </div>
+    </div>
+    <div class="food-grid">
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/أرز بلبن .jpg" alt="أرز بلبن"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">أرز بلبن</h3>
+          <p class="food-card-desc">أرز بلبن مصري أصيل ومميز.</p>
+          <div class="food-card-footer"><span class="food-price">30 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/مهلبية.jpg" alt="مهلبية"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">مهلبية</h3>
+          <p class="food-card-desc">مهلبية قشطية لذيذة.</p>
+          <div class="food-card-footer"><span class="food-price">30 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Drinks Section -->
+  <section class="food-section" id="drinks">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">المشروبات</h2>
+        <p>مشروبات ساقعة تروي عطشك</p>
+      </div>
+    </div>
+    <div class="food-grid">
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/بيبسي.jpg" onerror="this.src='img/أرز بلبن .jpg'" alt="بيبسي"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">بيبسي</h3>
+          <p class="food-card-desc">علبة كانز 330 مل.</p>
+          <div class="food-card-footer"><span class="food-price">20 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/7 أب.jpg" onerror="this.src='img/أرز بلبن .jpg'" alt="7 أب"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">7 أب</h3>
+          <p class="food-card-desc">علبة كانز 330 مل.</p>
+          <div class="food-card-footer"><span class="food-price">20 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/ماريندا برتقال.jpg" onerror="this.src='img/أرز بلبن .jpg'" alt="ميريندا برتقال"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">ميريندا برتقال</h3>
+          <p class="food-card-desc">علبة كانز 330 مل.</p>
+          <div class="food-card-footer"><span class="food-price">20 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+      <article class="food-card">
+        <div class="food-card-img-wrap"><img src="img/مياه معدنية.jpg" alt="مياه معدنية"><button class="food-card-fav"><i class="far fa-heart"></i></button></div>
+        <div class="food-card-body">
+          <h3 class="food-card-title">مياه معدنية</h3>
+          <p class="food-card-desc">زجاجة صغيرة.</p>
+          <div class="food-card-footer"><span class="food-price">10 ج</span><button class="btn-add"><i class="fas fa-plus"></i></button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</div>
+</main>
+<footer class="main-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير" style="height: 30px; vertical-align: middle;"> كشري التحرير</a></div>
+        <p class="footer-desc">من سنة 1982، كشري التحرير بيقدم أحلى وأنضف كشري في مصر. تجربة متتنسيش في كل معلقة.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/ElTahrirEG" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>روابط سريعة</h4><ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="menu.html" class="active">المنيو</a></li>
+        <li><a href="reservation.html">احجز مكان</a></li>
+        <li><a href="reviews.html">الآراء</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>مساعدة</h4><ul>
+        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="delivery.html">التوصيل</a></li>
+        <li><a href="team.html">فريق العمل</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>اشترك في أخبارنا</h4>
+        <p>تكون أول واحد يعرف عروضنا والأصناف الجديدة!</p>
+        <div class="newsletter-input-row">
+          <input type="email" placeholder="بريدك الإلكتروني...">
+          <button><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>جميع الحقوق محفوظة لكشري التحرير &copy; 2026</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+  function scrollToSection(id) {
+    var el = document.getElementById(id);
+    if (el) {
+      var position = el.offsetTop - 120;
+      window.scrollTo({ top: position, behavior: 'smooth' });
+    }
+  }
+</script>
+</body></html>
