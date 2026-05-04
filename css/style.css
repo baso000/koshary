@@ -493,7 +493,7 @@ main > .container { padding-top: 40px; }
   .promo-image { display: none; }
   .footer-social { justify-content: center; }
   
-  .menu-nav-sticky { top: 60px; }
+  .menu-nav-sticky { top: 0 !important; }
   .menu-nav-inner { flex-direction: column; align-items: stretch; gap: 10px; }
   .menu-search-wrap { width: 100%; }
 }
