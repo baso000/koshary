@@ -33,14 +33,14 @@
 <main>
   <div class="container">
     <div class="support-hero">
-      <h1><i class="fas fa-chair"></i> احجز ترابيزتك عندنا</h1>
-      <p>من غير زحمة.. احجز مكانك في التحرير واستمتع بأحلى أكلة مع صحابك أو عيلتك.</p>
+      <h1><i class="fas fa-chair"></i> احجز طاولة في أحد فروعنا</h1>
+      <p>ممكن تحجز مكان ليك ولعيلتك أو صحابك في الفرع اللي تحبه، املأ البيانات وهنأكد حجزك.</p>
     </div>
     <div class="form-card">
-      <h2><i class="fas fa-calendar-check"></i> هتيجي تشرفنا امتى؟</h2>
+      <h2><i class="fas fa-calendar-check"></i> بيانات الحجز</h2>
       <form id="reservationForm" onsubmit="validateForm(event,'reservationForm')">
         <div class="form-group">
-          <label for="resBranch"><i class="fas fa-store"></i> عايز تروح فرع إيه؟</label>
+          <label for="resBranch"><i class="fas fa-store"></i> اختار الفرع</label>
           <div class="input-icon-wrap"><i class="icon fas fa-store"></i>
             <select id="resBranch" class="form-control">
               <option value="downtown">فرع وسط البلد (شارع عبد الخالق ثروت)</option>
@@ -54,27 +54,27 @@
           </div>
         </div>
         <div class="form-group">
-          <label for="resName"><i class="fas fa-user"></i> اسمك الكريم</label>
+          <label for="resName"><i class="fas fa-user"></i> الاسم بالكامل</label>
           <div class="input-icon-wrap"><i class="icon fas fa-user"></i>
             <input type="text" id="resName" class="form-control" placeholder="اسمك">
           </div>
           <span id="resName-error" class="error-msg"></span>
         </div>
         <div class="form-group">
-          <label for="resDate"><i class="fas fa-calendar-alt"></i> يوم إيه بالظبط؟</label>
+          <label for="resDate"><i class="fas fa-calendar-alt"></i> تاريخ الحجز</label>
           <div class="input-icon-wrap"><i class="icon fas fa-calendar-alt"></i>
             <input type="date" id="resDate" class="form-control">
           </div>
           <span id="resDate-error" class="error-msg"></span>
         </div>
         <div class="form-group">
-          <label for="resTime"><i class="fas fa-clock"></i> هتيجي الساعة كام؟</label>
+          <label for="resTime"><i class="fas fa-clock"></i> وقت الوصول</label>
           <div class="input-icon-wrap"><i class="icon fas fa-clock"></i>
             <input type="time" id="resTime" class="form-control">
           </div>
         </div>
         <div class="form-group">
-          <label for="resPeople"><i class="fas fa-users"></i> كام فرد هيشرفنا؟</label>
+          <label for="resPeople"><i class="fas fa-users"></i> عدد الأفراد</label>
           <div class="input-icon-wrap"><i class="icon fas fa-users"></i>
             <input type="number" id="resPeople" class="form-control" placeholder="عدد الأفراد..." min="1" max="20">
           </div>
@@ -85,22 +85,27 @@
           <select class="form-control">
             <option value="">هطلب لما أقعد على الترابيزة</option>
             <optgroup label="أطباق الكشري">
-              <option>كشري التحرير (40 ج)</option>
-              <option>توب تحرير (55 ج)</option>
-              <option>لارج تحرير (65 ج)</option>
-              <option>كينج تحرير (80 ج)</option>
-              <option>وجبة ميجا لـ 3 أفراد (185 ج)</option>
-              <option>وجبة عائلية لـ 5 أفراد (300 ج)</option>
+              <option>كشري تحرير (40 ج)</option>
+              <option>علبة توب - وسط (55 ج)</option>
+              <option>علبة لارج - كبيرة (65 ج)</option>
+              <option>علبة كينج - أكبر حجم (80 ج)</option>
+              <option>وجبة ميجا - 3 أفراد (185 ج)</option>
+              <option>وجبة عائلية - 5 أفراد (300 ج)</option>
             </optgroup>
-            <optgroup label="تحلية وإضافات">
+            <optgroup label="الحلو والزيادات">
               <option>أرز بلبن (30 ج)</option>
               <option>مهلبية (30 ج)</option>
+              <option>حمص إضافي (15 ج)</option>
+              <option>دقة إضافية (10 ج)</option>
+              <option>صلصة إضافية (10 ج)</option>
+              <option>بصل مقرمش إضافي (10 ج)</option>
+              <option>شطة زيت إضافية (10 ج)</option>
             </optgroup>
-            <optgroup label="مشروبات">
-              <option>بيبسي (20 ج)</option>
-              <option>سفن اب (20 ج)</option>
-              <option>ميريندا برتقال (20 ج)</option>
-              <option>مياه معدنية (10 ج)</option>
+            <optgroup label="المشروبات">
+              <option>بيبسي كانز (20 ج)</option>
+              <option>سفن أب كانز (20 ج)</option>
+              <option>ميريندا برتقال كانز (20 ج)</option>
+              <option>مياه معدنية صغيرة (10 ج)</option>
             </optgroup>
           </select>
         </div>
@@ -109,7 +114,7 @@
           <textarea class="form-control" rows="3" placeholder="أي حاجة تانية تحب نجهزها لك؟ قولنا وإحنا معاك."></textarea>
         </div>
         <button type="submit" class="btn btn-primary btn-block">
-          <i class="fas fa-check-circle"></i> تمام كده.. سجل الحجز
+          <i class="fas fa-check-circle"></i> تأكيد الحجز
         </button>
         <div class="trust-badges">
           <div class="trust-item"><i class="fas fa-shield-halved"></i> حجزك مضمون</div>
@@ -125,7 +130,7 @@
     <div class="footer-grid">
       <div>
         <div class="footer-logo"><a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير" style="height: 30px; vertical-align: middle;"> كشري التحرير</a></div>
-        <p class="footer-desc">من سنة 1982، كشري التحرير بيقدم أحلى وأنضف كشري في مصر. تجربة متتنسيش في كل معلقة.</p>
+        <p class="footer-desc">من سنة 1982، كشري التحرير بيقدم كشري بجودة عالية ونضافة. موجودين في فروع كتير حواليك.</p>
         <div class="footer-social">
           <a href="https://www.facebook.com/ElTahrirEG" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
         </div>

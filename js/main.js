@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
     let user = sessionStorage.getItem("loggedInUser");
     let welcome = document.getElementById("userWelcome");
     if (user && welcome) {
-        welcome.innerHTML = '<i class="fas fa-user-check"></i> أهلاً، ' + user.split('@')[0];
+        welcome.innerHTML = '<i class="fas fa-user-check"></i> مرحباً، ' + user.split('@')[0];
     }
 });
 
@@ -112,7 +112,7 @@ function validateForm(e, fId) {
             ok = false;
         }
         if (ok) {
-            alert('تم تأكيد حجزك يا ' + n);
+            alert('حجزك اتأكد يا ' + n + '، تشرفنا في أي وقت.');
             f.reset();
         }
     } else if (fId === 'loginForm') {
@@ -123,12 +123,12 @@ function validateForm(e, fId) {
             ok = false;
         }
         if (ps.length < 6) {
-            showError('loginPass', 'كلمة المرور قصيرة جداً.');
+            showError('loginPass', 'كلمة المرور يجب أن تكون 6 أحرف على الأقل.');
             ok = false;
         }
         if (ok) {
             sessionStorage.setItem('loggedInUser', em);
-            alert('تم تسجيل الدخول!');
+            alert('تم تسجيل الدخول بنجاح.');
             window.location.href = 'index.html';
         }
     } else if (fId === 'contactForm') {
@@ -140,7 +140,7 @@ function validateForm(e, fId) {
             ok = false;
         }
         if (ok) {
-            alert('تم إرسال رسالتك بنجاح!');
+            alert('شكراً لرسالتك، هنرد عليك في أقرب وقت.');
             f.reset();
         }
     } else if (fId === 'registerForm') {
@@ -149,12 +149,12 @@ function validateForm(e, fId) {
         let rp = document.getElementById('regPass').value;
         let rc = document.getElementById('regPassConfirm').value;
         if (rn.length < 3 || re.indexOf('@') === -1 || rp.length < 6 || rp !== rc) {
-            alert('يرجى التأكد من البيانات وتطابق كلمة المرور.');
+            alert('يرجى التأكد من صحة البيانات وتطابق كلمة المرور.');
             ok = false;
         }
         if (ok) {
             sessionStorage.setItem('loggedInUser', re);
-            alert('تم إنشاء الحساب!');
+            alert('تم إنشاء الحساب بنجاح.');
             window.location.href = 'index.html';
         }
     }

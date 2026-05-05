@@ -1,258 +1,304 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>كشري التحرير | أحلى كشري في مصر</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-<header class="main-header">
-  <div class="container header-inner">
-    <a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير" style="height: 40px; vertical-align: middle;"> كشري التحرير</a>
-    <nav class="desktop-nav">
-      <ul>
-        <li><a id="nav-index" href="index.html" class="active">الرئيسية</a></li>
-        <li><a id="nav-menu" href="menu.html">المنيو</a></li>
-        <li><a id="nav-reservation" href="reservation.html">احجز مكان</a></li>
-        <li><a id="nav-delivery" href="delivery.html">التوصيل</a></li>
-        <li><a id="nav-reviews" href="reviews.html">الآراء</a></li>
-        <li><a id="nav-contact" href="contact.html">اتصل بنا</a></li>
-        <li><a id="nav-team" href="team.html">فريق العمل</a></li>
-      </ul>
-    </nav>
-    <div class="header-actions">
-      <span id="userWelcome"></span>
-      <button id="themeSwitchBtn" class="btn-theme" title="تبديل الثيم"><i class="fas fa-moon"></i></button>
-      <a href="login.html" class="btn-login"><i class="fas fa-user"></i> تسجيل الدخول</a>
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير"
+          style="height: 40px; vertical-align: middle;"> كشري التحرير</a>
+      <nav class="desktop-nav">
+        <ul>
+          <li><a id="nav-index" href="index.html" class="active">الرئيسية</a></li>
+          <li><a id="nav-menu" href="menu.html">المنيو</a></li>
+          <li><a id="nav-reservation" href="reservation.html">احجز مكان</a></li>
+          <li><a id="nav-delivery" href="delivery.html">التوصيل</a></li>
+          <li><a id="nav-reviews" href="reviews.html">الآراء</a></li>
+          <li><a id="nav-contact" href="contact.html">اتصل بنا</a></li>
+          <li><a id="nav-team" href="team.html">فريق العمل</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <span id="userWelcome"></span>
+        <button id="themeSwitchBtn" class="btn-theme" title="تبديل الثيم"><i class="fas fa-moon"></i></button>
+        <a href="login.html" class="btn-login"><i class="fas fa-user"></i> تسجيل الدخول</a>
+      </div>
     </div>
-  </div>
-</header>
-<main>
+  </header>
+  <main>
 
-<div class="container">
-  <section class="hero-section">
-    <div class="hero-left">
-      <div class="hero-badge"><i class="fas fa-fire"></i> الكشري الأصلي من سنة 1982</div>
-      <h1 class="hero-title">جعان؟<br><span>الحل عندنا في التحرير!</span></h1>
-      <p class="hero-desc">أحلى كشري هتدوقه في حياتك.. مكرونة، عدس، وصلصة صح، مع الدقة والبصل المحمر اللي يفتح النفس. الطعم اللي متربيين عليه.</p>
-      <div class="search-card">
-        <div class="search-tabs">
-          <button class="search-tab active" onclick="switchTab(this)"><i class="fas fa-motorcycle"></i> توصيل سريع</button>
-          <button class="search-tab" onclick="switchTab(this)"><i class="fas fa-store"></i> استلام من الفرع</button>
+    <div class="container">
+      <section class="hero-section">
+        <div class="hero-left">
+          <div class="hero-badge"><i class="fas fa-fire"></i> الكشري الأصلي من سنة 1982</div>
+          <h1 class="hero-title">جعان؟<br><span>اطلب كشري التحرير دلوقتي.</span></h1>
+          <p class="hero-desc">بنقدم طعم الكشري الأصلي من سنة 1982، مكرونة وصلصة ودقة وبصل مقرمش زي ما اتعودت عليه عندنا.</p>
+          <div class="search-card">
+            <div class="search-tabs">
+              <button class="search-tab active" onclick="switchTab(this)"><i class="fas fa-motorcycle"></i> توصيل
+                سريع</button>
+              <button class="search-tab" onclick="switchTab(this)"><i class="fas fa-store"></i> استلام من الفرع</button>
+            </div>
+            <div class="search-input-row">
+              <i class="fas fa-map-marker-alt"></i>
+              <input type="text" placeholder="فين مكانك بالظبط؟ (زي: وسط البلد، القاهرة)">
+              <a href="menu.html" class="btn btn-primary btn-sm">يلا اطلب دلوقتي</a>
+            </div>
+          </div>
         </div>
-        <div class="search-input-row">
-          <i class="fas fa-map-marker-alt"></i>
-          <input type="text" placeholder="فين مكانك بالظبط؟ (زي: وسط البلد، القاهرة)">
-          <a href="menu.html" class="btn btn-primary btn-sm">يلا اطلب دلوقتي</a>
+        <div class="hero-right">
+          <div class="hero-blob">
+            <img src="img/koshary1.jpg" alt="طبق كشري يجنن">
+          </div>
+          <div class="hero-stat stat-1"><i class="fas fa-clock"></i>
+            <div><strong>25 دقيقة</strong><small>وقت التوصيل</small></div>
+          </div>
+          <div class="hero-stat stat-2"><i class="fas fa-star"></i>
+            <div><strong>4.9 نجوم</strong><small>من أكتر من 50 ألف تقييم</small></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">اختار الحجم اللي يناسبك</h2>
+          <p class="section-subtitle">عندنا كل الأحجام اللي محتاجها، من أول العلبة الصغيرة لحد الوجبات العائلية.</p>
+        </div>
+        <div class="category-pills">
+          <div class="cat-pill active">صغير</div>
+          <div class="cat-pill">وسط</div>
+          <div class="cat-pill">كبير</div>
+          <div class="cat-pill">جامبو</div>
+          <div class="cat-pill">عائلي</div>
+          <div class="cat-pill">صلصة</div>
+          <div class="cat-pill">مشروبات</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="food-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">أكتر أطباق الناس بتطلبها</h2>
+            <p class="section-subtitle">أحجام مختلفة وأسعار مناسبة للكل</p>
+          </div>
+          <a href="menu.html" class="btn btn-outline btn-sm">المنيو كامل <i class="fas fa-arrow-left"></i></a>
+        </div>
+        <div class="food-grid">
+
+          <article class="food-card">
+            <div class="food-card-img-wrap">
+              <img src="img/علبة توب.jpg" alt="توب تحرير">
+              <span class="food-card-badge">الأكثر طلباً</span>
+              <button class="food-card-fav"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="food-card-body">
+              <div class="food-card-meta"><i class="fas fa-star"></i>4.9<span>&bull;</span><i
+                  class="fas fa-clock"></i>10 دقايق</div>
+              <h3 class="food-card-title">علبة توب (وسط)</h3>
+              <p class="food-card-desc">علبة حجم وسط، أكبر من العادية شوية.</p>
+              <div class="food-card-footer"><span class="food-price">55 ج</span><button class="btn-add"
+                  onclick="alert('علبة توب انضافت لطلبك.')"><i class="fas fa-plus"></i></button></div>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-card-img-wrap">
+              <img src="img/علبة لارج.jpg" alt="لارج تحرير">
+              <span class="food-card-badge badge-gold">أوفر حاجة</span>
+              <button class="food-card-fav"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="food-card-body">
+              <div class="food-card-meta"><i class="fas fa-star"></i>5.0<span>&bull;</span><i
+                  class="fas fa-clock"></i>10 دقايق</div>
+              <h3 class="food-card-title">علبة لارج (كبيرة)</h3>
+              <p class="food-card-desc">علبة حجم كبير للي جعان زيادة.</p>
+              <div class="food-card-footer"><span class="food-price">65 ج</span><button class="btn-add"
+                  onclick="alert('علبة لارج انضافت لطلبك.')"><i class="fas fa-plus"></i></button></div>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-card-img-wrap">
+              <img src="img/ميجا فويل.jpg" alt="وجبة عائلية">
+              <span class="food-card-badge badge-green">للعيلة</span>
+              <button class="food-card-fav"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="food-card-body">
+              <div class="food-card-meta"><i class="fas fa-star"></i>4.8<span>&bull;</span><i
+                  class="fas fa-clock"></i>15 دقيقة</div>
+              <h3 class="food-card-title">وجبة عائلية (5 أفراد)</h3>
+              <p class="food-card-desc">وجبة كبيرة تكفي 5 أشخاص ومعاها إضافات.</p>
+              <div class="food-card-footer"><span class="food-price">300 ج</span><button class="btn-add"
+                  onclick="alert('الوجبة العائلية انضافت لطلبك.')"><i class="fas fa-plus"></i></button></div>
+            </div>
+          </article>
+
+          <article class="food-card">
+            <div class="food-card-img-wrap">
+              <img src="img/ميجا فويل.jpg" alt="وجبة ميجا">
+              <span class="food-card-badge badge-gold">توفير</span>
+              <button class="food-card-fav"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="food-card-body">
+              <div class="food-card-meta"><i class="fas fa-star"></i>4.7<span>&bull;</span><i
+                  class="fas fa-clock"></i>12 دقيقة</div>
+              <h3 class="food-card-title">وجبة ميجا (3 أفراد)</h3>
+              <p class="food-card-desc">علبة كبيرة تكفي 3 أشخاص ومعاها إضافات.</p>
+              <div class="food-card-footer"><span class="food-price">185 ج</span><button class="btn-add"
+                  onclick="alert('وجبة ميجا انضافت لطلبك.')"><i class="fas fa-plus"></i></button></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="promo-banner">
+        <div class="promo-content">
+          <h2>هدية ليك.. خصم 20% على أول أوردر!</h2>
+          <p>استخدم كود <strong>TAHRIR20</strong> وأنت بتطلب دليفري ودلع نفسك بسعر أقل. العرض لفترة محدودة!</p>
+          <a href="menu.html" class="btn btn-white">اطلب دلوقتي واستفيد</a>
+        </div>
+        <div class="promo-image"><img src="img/koshary1.jpg" alt="عرض كشري"></div>
+      </div>
+    </div>
+
+    <section class="features-section">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">ليه تطلب من كشري التحرير؟</h2>
+          <p class="section-subtitle">بقالنا سنين بنقدم طعم مابيتغيرش وبنهتم جداً بالنضافة والجودة.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-award"></i></div>
+            <h3>أصل الكشري</h3>
+            <p>بدأنا من سنة 1982 وبنقدم طعم الكشري الأصلي اللي مبيتغيرش.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+            <h3>توصيل سريع</h3>
+            <p>التوصيل عندنا سريع عشان الأكل يوصلك سخن وفي أسرع وقت ممكن.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+            <h3>نضافة وأمان</h3>
+            <p>بنستخدم مكونات طازة وبنهتم بالنضافة في كل مرحلة من تحضير الأكل.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <h3>أسعار مناسبة</h3>
+            <p>بنقدم أحسن جودة وبأسعار مناسبة جداً وفي متناول الجميع.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <div class="container">
+        <div class="section-center">
+          <h2 class="section-title">إزاي تطلب من الموقع؟</h2>
+          <p class="section-subtitle">الموضوع بسيط.. 4 خطوات والأكل يبقى عندك.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-icon icon-primary"><i class="fas fa-bowl-food"></i></div>
+            <div class="step-badge">1</div>
+            <h3>اختار الحجم</h3>
+            <p>اختار حجم العلبة اللي محتاجها من المنيو بتاعنا.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-icon icon-secondary"><i class="fas fa-pepper-hot"></i></div>
+            <div class="step-badge">2</div>
+            <h3>حدد الإضافات</h3>
+            <p>ممكن تزود صلصة أو دقة أو شطة على حسب ما تحب.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-icon icon-accent"><i class="fas fa-credit-card"></i></div>
+            <div class="step-badge">3</div>
+            <h3>طريقة الدفع</h3>
+            <p>ممكن تدفع كاش لما الأوردر يوصل أو بالفيزا من الموقع.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-icon icon-dark"><i class="fas fa-smile"></i></div>
+            <div class="step-badge">4</div>
+            <h3>بالهنا والشفا</h3>
+            <p>استنى الأوردر يوصلك لحد البيت وبالهنا والشفا.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير"
+                style="height: 30px; vertical-align: middle;"> كشري التحرير</a></div>
+          <p class="footer-desc">من سنة 1982، كشري التحرير بيقدم كشري بجودة عالية ونضافة. موجودين في فروع كتير حواليك.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/ElTahrirEG" target="_blank" title="Facebook"><i
+                class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="menu.html">المنيو</a></li>
+            <li><a href="reservation.html">احجز مكان</a></li>
+            <li><a href="reviews.html">الآراء</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>مساعدة</h4>
+          <ul>
+            <li><a href="contact.html">اتصل بنا</a></li>
+            <li><a href="delivery.html">التوصيل</a></li>
+            <li><a href="team.html">فريق العمل</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>اشترك في أخبارنا</h4>
+          <p>تكون أول واحد يعرف عروضنا والأصناف الجديدة!</p>
+          <div class="newsletter-input-row">
+            <input type="email" placeholder="بريدك الإلكتروني...">
+            <button><i class="fas fa-paper-plane"></i></button>
+          </div>
         </div>
       </div>
     </div>
-    <div class="hero-right">
-      <div class="hero-blob">
-        <img src="img/koshary1.jpg" alt="طبق كشري يجنن">
-      </div>
-      <div class="hero-stat stat-1"><i class="fas fa-clock"></i><div><strong>25 دقيقة</strong><small>وقت التوصيل</small></div></div>
-      <div class="hero-stat stat-2"><i class="fas fa-star"></i><div><strong>4.9 نجوم</strong><small>من أكتر من 50 ألف تقييم</small></div></div>
+    <div class="footer-bottom">
+      <p>جميع الحقوق محفوظة لكشري التحرير &copy; 2026</p>
     </div>
-  </section>
-</div>
-
-<section class="categories-section">
-  <div class="container">
-    <div class="section-center">
-      <h2 class="section-title">نفسك في علبة إيه النهاردة؟</h2>
-      <p class="section-subtitle">عندنا كل الأحجام اللي تخطر على بالك.. من أول "تصبيرة" لحد "الوجبة العائلية".</p>
-    </div>
-    <div class="category-pills">
-      <div class="cat-pill active">صغير</div>
-      <div class="cat-pill">وسط</div>
-      <div class="cat-pill">كبير</div>
-      <div class="cat-pill">جامبو</div>
-      <div class="cat-pill">عائلي</div>
-      <div class="cat-pill">صلصة</div>
-      <div class="cat-pill">مشروبات</div>
-    </div>
-  </div>
-</section>
-
-<section class="food-section">
-  <div class="container">
-    <div class="section-header">
-      <div><h2 class="section-title">أكتر أطباق الناس بتحبها</h2><p class="section-subtitle">كل حجم بطعم يجنن وسعر على قد الإيد</p></div>
-      <a href="menu.html" class="btn btn-outline btn-sm">المنيو كامل <i class="fas fa-arrow-left"></i></a>
-    </div>
-    <div class="food-grid">
-
-      <article class="food-card">
-        <div class="food-card-img-wrap">
-          <img src="img/علبة توب.jpg" alt="توب تحرير">
-          <span class="food-card-badge">الأكثر طلباً</span>
-          <button class="food-card-fav"><i class="far fa-heart"></i></button>
-        </div>
-        <div class="food-card-body">
-          <div class="food-card-meta"><i class="fas fa-star"></i>4.9<span>&bull;</span><i class="fas fa-clock"></i>10 دقايق</div>
-          <h3 class="food-card-title">توب تحرير</h3>
-          <p class="food-card-desc">اللي ملوش منافس! علبة فيها كل اللي قلبك يحبه: صلصة، دقة، شطة، وبصل مقرمش.</p>
-          <div class="food-card-footer"><span class="food-price">55 ج</span><button class="btn-add" onclick="alert('أحلى توب تحرير انضاف لطلباتك!')"><i class="fas fa-plus"></i></button></div>
-        </div>
-      </article>
-
-      <article class="food-card">
-        <div class="food-card-img-wrap">
-          <img src="img/علبة لارج.jpg" alt="لارج تحرير">
-          <span class="food-card-badge badge-gold">أوفر حاجة</span>
-          <button class="food-card-fav"><i class="far fa-heart"></i></button>
-        </div>
-        <div class="food-card-body">
-          <div class="food-card-meta"><i class="fas fa-star"></i>5.0<span>&bull;</span><i class="fas fa-clock"></i>10 دقايق</div>
-          <h3 class="food-card-title">لارج تحرير</h3>
-          <p class="food-card-desc">لو الجوع قرصك.. دي العلبة اللي هتسد معاك بجد وتشبعك.</p>
-          <div class="food-card-footer"><span class="food-price">65 ج</span><button class="btn-add" onclick="alert('لارج تحرير وصل يا وحش!')"><i class="fas fa-plus"></i></button></div>
-        </div>
-      </article>
-
-      <article class="food-card">
-        <div class="food-card-img-wrap">
-          <img src="img/ميجا فويل.jpg" alt="وجبة عائلية">
-          <span class="food-card-badge badge-green">للعيلة</span>
-          <button class="food-card-fav"><i class="far fa-heart"></i></button>
-        </div>
-        <div class="food-card-body">
-          <div class="food-card-meta"><i class="fas fa-star"></i>4.8<span>&bull;</span><i class="fas fa-clock"></i>15 دقيقة</div>
-          <h3 class="food-card-title">وجبة عائلية لـ 5 أفراد</h3>
-          <p class="food-card-desc">لمة العيلة مابتكملش غير بصينية كشري كبيرة تكفي الكل وتشبعهم.</p>
-          <div class="food-card-footer"><span class="food-price">300 ج</span><button class="btn-add" onclick="alert('الوجبة العائلية جاهزة للمة العيلة!')"><i class="fas fa-plus"></i></button></div>
-        </div>
-      </article>
-
-      <article class="food-card">
-        <div class="food-card-img-wrap">
-          <img src="img/ميجا فويل.jpg" alt="وجبة ميجا">
-          <span class="food-card-badge badge-gold">توفير</span>
-          <button class="food-card-fav"><i class="far fa-heart"></i></button>
-        </div>
-        <div class="food-card-body">
-          <div class="food-card-meta"><i class="fas fa-star"></i>4.7<span>&bull;</span><i class="fas fa-clock"></i>12 دقيقة</div>
-          <h3 class="food-card-title">وجبة ميجا لـ 3 أفراد</h3>
-          <p class="food-card-desc">وجبة مجمعة وموفرة.. تملى العين وتشبع البطن وبسعر حكاية.</p>
-          <div class="food-card-footer"><span class="food-price">185 ج</span><button class="btn-add" onclick="alert('وجبة ميجا انضافت.. بالهنا والشفا!')"><i class="fas fa-plus"></i></button></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<div class="container">
-  <div class="promo-banner">
-    <div class="promo-content">
-      <h2>هدية ليك.. خصم 20% على أول أوردر!</h2>
-      <p>استخدم كود <strong>TAHRIR20</strong> وأنت بتطلب دليفري ودلع نفسك بسعر أقل. العرض لفترة محدودة!</p>
-      <a href="menu.html" class="btn btn-white">اطلب دلوقتي واستفيد</a>
-    </div>
-    <div class="promo-image"><img src="img/koshary1.jpg" alt="عرض كشري"></div>
-  </div>
-</div>
-
-<section class="features-section">
-  <div class="container">
-    <div class="section-center">
-      <h2 class="section-title">إشمعنى كشري التحرير؟</h2>
-      <p class="section-subtitle">بقالنا سنين بنقدم طعم مابيتغيرش، نضافة وجودة رقم 1.</p>
-    </div>
-    <div class="features-grid">
-      <div class="feature-card"><div class="feature-icon"><i class="fas fa-award"></i></div><h3>أصل الكشري</h3><p>احنا اللي بدأنا الحكاية من 1982، وبنقدم السر الأصلي اللي ملوش تقليد.</p></div>
-      <div class="feature-card"><div class="feature-icon"><i class="fas fa-bolt"></i></div><h3>دليفري طيارة</h3><p>أكلك هيوصلك سخن وفي وقت قياسي، عشان تستمتع بيه وهو لسه طالع.</p></div>
-      <div class="feature-card"><div class="feature-icon"><i class="fas fa-leaf"></i></div><h3>نضافة مية مية</h3><p>كل حاجة فريش وبأعلى جودة، من أول حباية الرز لحد آخر معلقة صلصة.</p></div>
-      <div class="feature-card"><div class="feature-icon"><i class="fas fa-hand-holding-heart"></i></div><h3>سعر على القد</h3><p>مش بس طعم، ده كمان سعر يفرحك ويناسب ميزانيتك في أي وقت.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="steps-section">
-  <div class="container">
-    <div class="section-center">
-      <h2 class="section-title">تطلب إزاي في دقيقة؟</h2>
-      <p class="section-subtitle">الموضوع بسيط.. 4 خطوات والأكل يبقى قدامك.</p>
-    </div>
-    <div class="steps-grid">
-      <div class="step-card">
-        <div class="step-icon icon-primary"><i class="fas fa-bowl-food"></i></div>
-        <div class="step-badge">1</div>
-        <h3>اختار الحجم</h3>
-        <p>صغير، وسط، أو علبة كينج؟ اختار اللي يسد معاك.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-icon icon-secondary"><i class="fas fa-pepper-hot"></i></div>
-        <div class="step-badge">2</div>
-        <h3>ظبط الإضافات</h3>
-        <p>حدد الشطة والصلصة والزيادات اللي تحبها على مزاجك.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-icon icon-accent"><i class="fas fa-credit-card"></i></div>
-        <div class="step-badge">3</div>
-        <h3>ادفع براحتك</h3>
-        <p>كاش عند الاستلام أو فيزا.. اللي يريحك متاح عندنا.</p>
-      </div>
-      <div class="step-card">
-        <div class="step-icon icon-dark"><i class="fas fa-smile"></i></div>
-        <div class="step-badge">4</div>
-        <h3>بالهنا والشفا!</h3>
-        <p>استعد لأحلى أكلة كشري هتوصلك سخنة وطازة لحد عندك.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
-<footer class="main-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo"><a href="index.html" class="logo"><img src="img/اللوجو.jpg" alt="كشري التحرير" style="height: 30px; vertical-align: middle;"> كشري التحرير</a></div>
-        <p class="footer-desc">من 1982، كشري التحرير بيقدم أحلى وأنضف كشري في مصر. تجربة متتنسيش في كل معلقة.</p>
-        <div class="footer-social">
-          <a href="https://www.facebook.com/ElTahrirEG" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-        </div>
-      </div>
-      <div class="footer-col"><h4>روابط سريعة</h4><ul>
-        <li><a href="index.html" class="active">الرئيسية</a></li>
-        <li><a href="menu.html">المنيو</a></li>
-        <li><a href="reservation.html">احجز مكان</a></li>
-        <li><a href="reviews.html">الآراء</a></li>
-      </ul></div>
-      <div class="footer-col"><h4>مساعدة</h4><ul>
-        <li><a href="contact.html">اتصل بنا</a></li>
-        <li><a href="delivery.html">التوصيل</a></li>
-        <li><a href="team.html">فريق العمل</a></li>
-      </ul></div>
-      <div class="footer-col"><h4>اشترك في أخبارنا</h4>
-        <p>تكون أول واحد يعرف عروضنا والأصناف الجديدة!</p>
-        <div class="newsletter-input-row">
-          <input type="email" placeholder="بريدك الإلكتروني...">
-          <button><i class="fas fa-paper-plane"></i></button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>جميع الحقوق محفوظة لكشري التحرير &copy; 2026</p>
-  </div>
-</footer>
-<script src="js/main.js"></script>
-<script>
-  let catPills = document.querySelectorAll('.cat-pill');
-  for (let i = 0; i < catPills.length; i++) {
-    catPills[i].addEventListener('click', function () {
-      for (let j = 0; j < catPills.length; j++) {
-        catPills[j].classList.remove('active');
-      }
-      this.classList.add('active');
-    });
-  }
-</script>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>
+    let catPills = document.querySelectorAll('.cat-pill');
+    for (let i = 0; i < catPills.length; i++) {
+      catPills[i].addEventListener('click', function () {
+        for (let j = 0; j < catPills.length; j++) {
+          catPills[j].classList.remove('active');
+        }
+        this.classList.add('active');
+      });
+    }
+  </script>
 </body>
+
 </html>
